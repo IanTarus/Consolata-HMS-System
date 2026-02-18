@@ -1,0 +1,14 @@
+# Java
+*.class
+target/
+.idea/
+*.iml
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# System
+.DS_Store
+Thumbs.db
